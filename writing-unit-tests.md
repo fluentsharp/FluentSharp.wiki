@@ -55,10 +55,10 @@ Linked from the main O2 Platform UI, there is a tool called **Write for NUnitGUI
 
 
 
-###Other Resources and articles:
+#### Other Resources and articles:
 
 * [OWASP O2 Platform in Action Part l: Using C# script to write unit test](http://blog.michaelhidalgo.info/2014/12/owasp-o2-platform-in-action-part-l.html) - by Michael Hidalgo
 
-###Related issues
+#### Related issues
 
 * [Fix the 'Write Unit Tests' UI](https://github.com/o2platform/FluentSharp/issues/41)
