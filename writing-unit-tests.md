@@ -28,3 +28,7 @@ return "nunit.framework.dll".assembly();
 ###Resources and articles:
 
 * [OWASP O2 Platform in Action Part l: Using C# script to write unit test](http://blog.michaelhidalgo.info/2014/12/owasp-o2-platform-in-action-part-l.html) - by Michael Hidalgo
+
+###Related issues
+
+* [Fix the 'Write Unit Tests' UI](https://github.com/o2platform/FluentSharp/issues/41)
