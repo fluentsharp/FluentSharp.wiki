@@ -28,6 +28,7 @@ return "nunit.framework.dll".assembly();
 
 Linked from the main O2 Platform UI, there is a tool called ....
 
+![image](https://cloud.githubusercontent.com/assets/656739/5446151/deaf813c-84b2-11e4-87b0-127cfc712c40.png)
 
 
 ###Resources and articles:
