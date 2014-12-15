@@ -2,7 +2,7 @@ There are multiple ways to write UnitTests using the O2Platform and its multiple
 
 Here is a simple example
 
-```
+```csharp
 Assert.IsTrue(int.MaxValue == 0x7FFFFFFF);
 Assert.IsTrue(2==2);
 
@@ -13,7 +13,7 @@ return "all ok";
 
 which can be re-written like this using the [FluentSharp.NUnit](https://github.com/o2platform/FluentSharp/tree/master/FluentSharp.NUnit) apis
 
-```
+```csharp
 (int.MaxValue == 0x7FFFFFFF).assert_Is_True();  //Assert.IsTrue(int.MaxValue == 0x7FFFFFFF);
 (int.MaxValue).assert_Is(0x7FFFFFFF);
 2.assert_Bigger_Than(1);
@@ -25,5 +25,6 @@ return "nunit.framework.dll".assembly();
 ```
 
 
+###Resources and articles:
 
 * [OWASP O2 Platform in Action Part l: Using C# script to write unit test](http://blog.michaelhidalgo.info/2014/12/owasp-o2-platform-in-action-part-l.html) - by Michael Hidalgo
