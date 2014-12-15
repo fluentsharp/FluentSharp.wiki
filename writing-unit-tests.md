@@ -26,7 +26,7 @@ return "nunit.framework.dll".assembly();
 //using FluentSharp.NUnit
 ```
 
-#### Using the 'Write for NUnitGUI'''
+#### Using the 'Write for NUnitGUI'
 
 Linked from the main O2 Platform UI, there is a tool called **Write for NUnitGUI**
 
@@ -45,12 +45,15 @@ Linked from the main O2 Platform UI, there is a tool called **Write for NUnitGUI
 ![image](https://cloud.githubusercontent.com/assets/5729981/5446199/7c772488-84b3-11e4-85e3-8b6e90d1a8e6.png)
 
 4) Write a test that fails and see it fail in the UI
+
 ![image](https://cloud.githubusercontent.com/assets/5729981/5446226/c1db1fa2-84b3-11e4-9f0a-8440c3b89d82.png)
 
 5) You can also use the **Run in NUnit Console** link to run the test on the Console (which is a bit faster)
+
 ![image](https://cloud.githubusercontent.com/assets/5729981/5446232/de358caa-84b3-11e4-8c9c-9b816c450e18.png)
 
 6) The  **Run in NUnit Console**  also provides a nice visual clue for passing and failing tests
+
 ![image](https://cloud.githubusercontent.com/assets/5729981/5446245/017d9608-84b4-11e4-9f22-288870bd3aaa.png)
 
 
