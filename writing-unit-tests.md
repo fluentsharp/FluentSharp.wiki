@@ -1,6 +1,8 @@
 There are multiple ways to write UnitTests using the O2Platform and its multiple REPLs.
 
-Here is a simple example
+####Using the FluentSharp REPL
+
+You can consume the NUnit Apis directly on the C# REPL:
 
 ```csharp
 Assert.IsTrue(int.MaxValue == 0x7FFFFFFF);
@@ -24,7 +26,7 @@ return "nunit.framework.dll".assembly();
 //using FluentSharp.NUnit
 ```
 
-### Using the 'Write for NUnitGUI'''
+#### Using the 'Write for NUnitGUI'''
 
 Linked from the main O2 Platform UI, there is a tool called **Write for NUnitGUI**
 
