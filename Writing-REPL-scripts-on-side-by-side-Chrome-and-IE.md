@@ -1,4 +1,4 @@
-[[C# REPL]] / **Writing REPL scripts on side-by-side Chrome and IE**
+[[FluentSharp]] / [[C# REPL]] / 
 
 Script that creates an REPL UI with IE and Chrome side-by-side 
 
