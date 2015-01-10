@@ -21,3 +21,4 @@ Other:
 * blog posts at [O2 platform](http://blog.diniscruz.com/search/label/O2%20Platform)
 * [O2 Platform videos](http://blog.diniscruz.com/2012/04/39-o2-platform-videos-with-12k-youtube.html)
 * https://o2platform.wordpress.com/
+* https://github.com/o2platform/Book_WebAutomation/blob/master/WinForms.md
