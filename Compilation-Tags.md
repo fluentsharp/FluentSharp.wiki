@@ -167,6 +167,7 @@
 
     // Markdown In Div
     $(document).ready(function () {
+		alert('scrub running');
         emitSourceNotesMarkup();
     })
 </script>
