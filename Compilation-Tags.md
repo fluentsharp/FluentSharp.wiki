@@ -64,3 +64,28 @@ to use `gitHubResolver`, thus **WorkOffline** turns off github downloads|
 |//using {namespace}|injects using statement|-handling logic begins in Ast_CSharp_ExtensionMethods_Code_Generation.mapCodeO2References.|
 |//generateDebugSymbols|generates source files for compiled code|-handling logic begins in Ast_CSharp_ExtensionMethods_Code_Generation.mapCodeO2References.
 								-sets compilerOptions.generateDebugSymbols            = true  |
+
+
+
+###REPL Threading Tags
+
+The REPL maintains a continuously generated Assembly which has a single class with a single public method whose source is the REPL CLI stack.  The threading of Compilation of the REPL Assembly is modified by the O2 compilation tags, //**StaThread** and //**MtaThread**.     
+
+- StaThread executes compilation on a STA thread (see STA threading and COM and WindowsForms interactions)  
+- MtaThread executes compilation on an MTA thread  
+- not providing a tag executes compilation as a regular delegate invoke
+- 
+|**Tag**|**Description**|**Source Comments**|
+|-------|---------------|-------------------|
+|//StaThread|executes compilation on a STA thread|-handling logic begins in  `Ast_CSharp_ExtensionMethods_Code_Generation.mapCodeO2References`.       
+  - set compilerOptions.ExecuteInStaThread  = true
+-`CSharp_FastCompiler_ExtensionMethods_Execute.executeFirstMethod(this Assembly assembly, bool executeInStaThread, bool executeInMtaThread, object[] parameters) `   
+implements the STA/MTA/normal semantics
+	- executes the first public method in an assembly|
+|//MtaThread|MtaThread executes compilation on an MTA thread|-handling logic begins in Ast_CSharp_ExtensionMethods_Code_Generation.mapCodeO2References.
+								-set compilerOptions.ExecuteInMtaThread              = true
+							-CSharp_FastCompiler_ExtensionMethods_Execute.executeFirstMethod(this Assembly assembly ,  bool 
+									executeInStaThread, bool executeInMtaThread, object[] parameters) 
+								-implements the STA/MTA/normal semantics
+								-executes the first public method in an assembly|
+								
