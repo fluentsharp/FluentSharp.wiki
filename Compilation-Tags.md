@@ -1,10 +1,11 @@
 #Compilation Tags
 
 
-Compilation Tags may be added to source, as comments, to further specify code generation and compilation options. 
+Compilation Tags may be added to source code, as comments, to further specify code generation and compilation options. 
 
 
 ###Downloading Tags:
+The following tags specify the external source code files, assemblies and other dependencies needed for compilation.  Note:  The REPL, by default, uses `CSharp_FastCompiler` to compile scripts.  However if more than one source file is specified compilation is performed by `CompileEngine`.
 
 |**Tag**|**Description**|
 |-------|---------------|
