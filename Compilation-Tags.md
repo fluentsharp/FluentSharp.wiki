@@ -188,20 +188,20 @@ Compilation Tags may be added to source, as comments, to further specify code ge
 |**Tag**|**Description**|
 |-------|---------------|
 |//WorkOffline|Indicates the compiler doesn't need to load referenced assemblies.  It overrides other tags.
-[](sourcenote)
+![](sourcenote)
 
 - `Ast_CSharp_ExtensionMethods_Code_Generation.mapCodeO2References`  
   - set `compilerOptions.WorkOffline = true`   
 - `CSharp_FastCompiler`'s static Ctor wires  `AssemblyResolver.ExternalAssemblerResolver`
 to use `gitHubResolver`, thus **WorkOffline** turns off github downloads
-[](end)
+![](end)
 |
 |//O2Tag_OnlyAddReferencedAssemblies|
 |must begin first line of code.  clears all references and forces explicit referencing via <b>//O2Ref</b>
-[](sourcenote)
+![](sourcenote)
 - `Ast_CSharp_ExtensionMethods_Code_Generation.mapCodeO2References`.
  - sets `compilerOptions.onlyAddReferencedAssemblies = true `
 - `CompileEngine.addReferencesIncludedInSourceCode` scrubs the `ReferencedAssemblies`
   - NOTE: if compiling multiple files we use `CompileEngine` rather than `CSharp_FastCompiler`
   - if any of the provided source files starts with **O2Tag_OnlyAddReferencedAssemblies** it clears `ReferencedAssemblies`
-[](end)
+![](end)
