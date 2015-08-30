@@ -1,7 +1,8 @@
 #Compilation Tags
 
 
-<script src="http://ajax.microsoft.com/ajax/jquery/jquery-1.4.2.min.js" type="text/javascript"></script>
+<script src="http://ajax.microsoft.com/ajax/jquery/jquery-1.4.2.min.js" type="text/javascript">
+</script>
 
 <script type="text/javascript">
     /*
